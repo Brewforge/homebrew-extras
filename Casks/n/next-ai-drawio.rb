@@ -15,7 +15,7 @@ cask "next-ai-drawio" do
     strategy :github_latest
   end
 
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Next AI Draw.io.app"
 
