@@ -6,8 +6,8 @@ cask "wpsoffice-en" do
   hdid = "11a27203ebea456b23522df31cfd8095"
 
   version "8699"
-  sha256 arm:   "7aa402cd41c3afbfe33a3b0b308b9c207bac02fef33649897993e3ead9c8fe5a",
-         intel: "0de6b2f7cbb751a13db9ea9632c2038d52fd829be7fd3643b14f0e90ed40e8b0"
+  sha256 arm:   "75cfe526f929e13d83d8e12be0121c125da771bf8128bc8a2d4d162ffe567eb6",
+         intel: "33fb7ad2dc719207279944bf224815b0c89b4a8519a1352ab19a88c63a5f18f2"
 
   url "https://wdl1.pcfg.cache.wpscdn.com/wpsdl/macwpsoffice/download/installer/WPSOffice_#{arch}_#{channel}.dmg"
   name "WPS Office"
@@ -25,7 +25,7 @@ cask "wpsoffice-en" do
     end
   end
 
-  depends_on macos: :big_sur
+  depends_on :macos
 
   app "wpsoffice.app"
 
