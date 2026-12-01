@@ -1,0 +1,27 @@
+name: validate
+
+# New: this tap had no validation at all, so its bump pull requests were being
+# auto-merged unseen.
+#
+# The checks themselves live in Brewforge/.github, shared with the other taps.
+on:
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.head_ref || github.ref_name }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    uses: Brewforge/.github/.github/workflows/tap-validate.yml@main
+    with:
+      tap: brewforge/extras
+      # TODO: flip to true once the tree passes `brew style` — this tap still
+      # carries offenses in entries that are broken upstream anyway (see
+      # "validate: 新校验发现的坏条目"), and styling them here would drag a
+      # download of every one of them into this pull request.
+      style-whole-tap: false
