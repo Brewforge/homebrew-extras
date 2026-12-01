@@ -8,12 +8,12 @@ cask "mineru" do
   homepage "https://mineru.net/"
 
   livecheck do
-    url "https://webpub.shlab.tech/MinerU/latest/mac_arm/latest.yml?a=1"
-    regex(/version: (\\d.+)/i)
+    url "https://webpub.shlab.tech/MinerU/latest/mac_arm/latest-mac.yml"
+    regex(/version:\s*(\d+(?:\.\d+)+)/i)
   end
 
   depends_on arch: :arm64
-  depends_on macos: :big_sur
+  depends_on :macos
 
   app "MinerU.app"
 

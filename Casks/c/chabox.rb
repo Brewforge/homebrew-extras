@@ -4,7 +4,7 @@ cask "chabox" do
 
   url "https://webpath.iche2.com/release/ChaBox-#{version}-universal.dmg"
   name "ChaBox"
-  desc "ChaBox: Open-source offline file security workstation."
+  desc ": Open-source offline file security workstation"
   homepage "https://webpath.iche2.com/chadoc/en/"
 
   livecheck do
@@ -17,7 +17,5 @@ cask "chabox" do
 
   app "ChaBox.app"
 
-  zap trash: [
-    "~/Library/Caches/com.iche2.chabox.macos",
-  ]
+  zap trash: "~/Library/Caches/com.iche2.chabox.macos"
 end

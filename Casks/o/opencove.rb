@@ -1,6 +1,6 @@
 cask "opencove" do
-  version "0.2.0-nightly.20260426.1"
-  sha256 "68bcfed2021b23f0d188d1a8df894f256a0a850e917757947ff6bd1a63ccecd2"
+  version "0.5.2"
+  sha256 "b67a9f1ab0379ed7170fc9db8e41e41659f9de19958afe34af257de89acc14ae"
 
   url "https://github.com/DeadWaveWave/opencove/releases/download/v#{version}/OpenCove-#{version}-mac-arm64.dmg"
   name "OpenCove"
@@ -8,23 +8,16 @@ cask "opencove" do
   homepage "https://github.com/DeadWaveWave/opencove"
 
   livecheck do
-    # url :url
-    # regex(/OpenCove[._-]v?(\d+(?:\.\d+)*-nightly\.\d+\.\d+)-mac-arm64\.dmg/i)
-    # strategy :github_releases do |json, regex|
-    #   json.map do |release|
-    #     release["assets"]&.map do |asset|
-    #       match = asset["browser_download_url"]&.match(regex)
-    #       next if match.nil?
-
-    #       match[1]
-    #     end
-    #   end.flatten.compact
-    # end
-    skip "GitHub pre-release"
+    # Every nightly of this cask is a GitHub pre-release and the artifact is
+    # replaced in place, so pin a stable release and follow the stable tag.
+    url "https://github.com/DeadWaveWave/opencove"
+    strategy :github_latest
   end
 
   depends_on arch: :arm64
-  depends_on macos: :big_sur
+  # The app declares Monterey as its minimum; `brew style` removes a minimum
+  # that is older than Homebrew's own, and the audit rejects a missing one.
+  depends_on macos: :monterey
 
   app "OpenCove.app"
 
