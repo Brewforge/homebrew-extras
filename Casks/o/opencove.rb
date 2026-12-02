@@ -1,6 +1,6 @@
 cask "opencove" do
-  version "0.5.2"
-  sha256 "b67a9f1ab0379ed7170fc9db8e41e41659f9de19958afe34af257de89acc14ae"
+  version "0.5.3"
+  sha256 "a9eeeb9f8ab4556bd13d79cf310fe15ccc0b325abbf5d9b835bd2e6f3a9aed92"
 
   url "https://github.com/DeadWaveWave/opencove/releases/download/v#{version}/OpenCove-#{version}-mac-arm64.dmg"
   name "OpenCove"
