@@ -1,6 +1,6 @@
 cask "peazip" do
-  version "11.4.0"
-  sha256 "b31ec81e13dbe21a6189637855e55b827b2c7de046ba97060b689ace3f6248f9"
+  version "11.5.0"
+  sha256 "1c1bb33df03f4757bb7f15af1a3256e87183af5e141657e5b815bbf54babbc07"
 
   url "https://github.com/peazip/PeaZip/releases/download/#{version}/peazip-#{version}.DARWIN.aarch64.dmg"
   name "Peazip"
