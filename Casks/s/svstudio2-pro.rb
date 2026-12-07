@@ -1,5 +1,5 @@
 cask "svstudio2-pro" do
-  version "2.0.7"
+  version "2.1.2"
   sha256 :no_check
 
   url "https://download.dreamtonics.com/svstudio2/svstudio2-pro-setup-latest.pkg"
@@ -8,7 +8,10 @@ cask "svstudio2-pro" do
   homepage "https://dreamtonics.com/synthesizerv/"
 
   livecheck do
-    skip "No version information available"
+    # 站点被 Cloudflare 拦（403），但 pkg 是滚动的 "latest" 固定地址，
+    # 直接读包内 Info.plist 里的版本即可。
+    url "https://download.dreamtonics.com/svstudio2/svstudio2-pro-setup-latest.pkg"
+    strategy :extract_plist
   end
 
   depends_on :macos
