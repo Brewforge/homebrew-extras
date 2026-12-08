@@ -1,6 +1,6 @@
 cask "ytsage" do
-  version "5.6.5"
-  sha256 "8daf10a00d6893ee027082a401a4802d67507bb8542c3a21bccd1935470a1ae3"
+  version "5.7.8"
+  sha256 "3f93be4a26b997b6938aeffd1418ad07b4a08347a830f089b9ad5fab07459834"
 
   url "https://github.com/oop7/YTSage/releases/download/v#{version}/YTSage-v#{version}-arm64.dmg"
   name "YTSage"
