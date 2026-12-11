@@ -1,8 +1,8 @@
 cask "goldendict-ng" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "26.11.1,6.12.0"
-  sha256 arm:   "86f7bfc7e20595ded583757c77c30e5fd56407728adea38af7ead124c51d7613",
+  version "26.11.2,6.12.0"
+  sha256 arm:   "31160fdc3eae4c5019d68b36031dd69d74cac917c0533055e23f1ace8ca1672a",
          intel: "848823731819e21c615a3ca39c7b968b2af47bdc6df32ee7682026e2ed3422eb"
 
   url "https://github.com/xiaoyifang/goldendict-ng/releases/download/v#{version.csv.first}/GoldenDict-ng-#{version.csv.first}-Qt#{version.csv.second}-macOS-#{arch}.dmg"
