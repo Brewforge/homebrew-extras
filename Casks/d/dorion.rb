@@ -1,9 +1,9 @@
 cask "dorion" do
   arch arm: "aarch64", intel: "x64"
 
-  version "7.0.1"
-  sha256 arm:   "870fcb4bbdfc43750f0332535009deb1f09ed7a5fa286f1f7fb11484c4925fa2",
-         intel: "fec7019fbd2014c9a03b8436f86c5d2591bc0881b36008004428e62dc0240142"
+  version "7.1.0"
+  sha256 arm:   "538cdbb79058d35e95389745b4f0fbd772f8018881d8639a66df84b5fe68fe81",
+         intel: "76fb08c3f4e979475b9579d2b61d126b7e7cfbbcf18c38ee5f81e29b7873522e"
 
   url "https://github.com/SpikeHD/Dorion/releases/download/v#{version}/Dorion_#{version}_#{arch}.dmg"
   name "Dorion"
