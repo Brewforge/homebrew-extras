@@ -1,9 +1,9 @@
 cask "media-downloader" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "5.6.8"
-  sha256 arm:   "ec69ace0baa6c6282db18231aa1d311f4785564b104f7b5377c7010999f32ee0",
-         intel: "f534f98b6a93f3a99748eb9534fd93fbacfb7fcda3cb501b4195f2906c176314"
+  version "5.6.9"
+  sha256 arm:   "d646867c65f5ea4bcc07eb1e34f198f240146adaec15a67ed0ce6c7cc261ccdd",
+         intel: "277394bd30dbe645941578b953769ad0b09720a5b0cbdb64bf158fb4737bccc7"
 
   url "https://github.com/mhogomchungu/media-downloader/releases/download/#{version}/MediaDownloaderQt6-#{arch}-#{version}.dmg"
   name "Media Downloader"
