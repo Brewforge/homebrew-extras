@@ -1,9 +1,9 @@
 cask "cudatext" do
   arch arm: "aarch64", intel: "amd64"
 
-  version "1.240.0.6"
-  sha256 arm:   "b958da0ae86b3d72fc19fbab1a40a6e8c5b3a47de9d209e8f867bde67401f8d2",
-         intel: "3d723e9b8ef3e30c43d7328d808f5c77f19b0f69f70d46a37ab1e4c62b09ccbd"
+  version "1.242.0.0"
+  sha256 arm:   "b92298635a80eeb7602aa33bd19b82c1984e39f63536d2e6562af267616c0709",
+         intel: "45f0ab6ab6a741bd107a6ad1e29cc29b481ca9651060e502ea853e104bc3284b"
 
   url "https://downloads.sourceforge.net/cudatext/release/#{version}/cudatext-macos-cocoa-#{arch}-#{version}.zip?viasf=1"
   name "CudaText"
