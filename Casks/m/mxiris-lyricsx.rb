@@ -1,6 +1,6 @@
 cask "mxiris-lyricsx" do
-  version "1.9.2,10902999"
-  sha256 "4235a2b5f6ccba839e15886af58b42c72b54c4992fa645a14e9eadae62d6508a"
+  version "1.10.0,11000999"
+  sha256 "7badb84846f646916283ab50a0620a0c4871a37d27a4e820dfa30f2b4e8eef9c"
 
   url "https://github.com/MxIris-LyricsX-Project/LyricsX/releases/download/v#{version.csv.first}/LyricsX_#{version.csv.first}+#{version.csv.second}.zip"
   name "LyricsX"
@@ -16,7 +16,7 @@ cask "mxiris-lyricsx" do
 
   auto_updates true
   conflicts_with cask: "lyricsx"
-  depends_on macos: :monterey
+  depends_on macos: :sonoma
 
   app "LyricsX.app"
 
