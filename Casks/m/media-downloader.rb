@@ -15,6 +15,8 @@ cask "media-downloader" do
     strategy :github_latest
   end
 
+  # 5.6.9 的 dmg 里 Mach-O 的 `LC_BUILD_VERSION` minos 是 14.0（Info.plist
+  # 没有 LSMinimumSystemVersion，audit 是从二进制里读的），所以下限是 sequoia。
   depends_on macos: :sequoia
 
   app "MediaDownloader.app"
