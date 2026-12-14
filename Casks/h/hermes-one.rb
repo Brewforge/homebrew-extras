@@ -1,9 +1,9 @@
 cask "hermes-one" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.7.9"
-  sha256 arm:   "737fadab564f2585c4c41958356016a6ef58044288f83b92437c7e74337ea7eb",
-         intel: "62e3a9d5212ae2c24c12c5d533d7f6dd516740645090c671bb4f997ff553f0ab"
+  version "0.8.0"
+  sha256 arm:   "18eebbfcc9f08186906728c22a2589737e5312cc2d054b8b9607d1dc63ce3e06",
+         intel: "41866c4444897a47bf3a3ae513673b352c03b75b1e19d78b4ce4f328f2657e24"
 
   url "https://github.com/fathah/hermes-desktop/releases/download/v#{version}/hermes-desktop-#{version}-#{arch}.dmg"
   name "Hermes Agent"
