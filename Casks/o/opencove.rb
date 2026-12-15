@@ -1,6 +1,6 @@
 cask "opencove" do
-  version "0.5.3"
-  sha256 "a9eeeb9f8ab4556bd13d79cf310fe15ccc0b325abbf5d9b835bd2e6f3a9aed92"
+  version "0.6.0"
+  sha256 "de9e1894e6a5832bbfad8ebabbf85751562e391ce1602eb50a74289039255650"
 
   url "https://github.com/DeadWaveWave/opencove/releases/download/v#{version}/OpenCove-#{version}-mac-arm64.dmg"
   name "OpenCove"
@@ -17,7 +17,7 @@ cask "opencove" do
   depends_on arch: :arm64
   # The app declares Monterey as its minimum; `brew style` removes a minimum
   # that is older than Homebrew's own, and the audit rejects a missing one.
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "OpenCove.app"
 
