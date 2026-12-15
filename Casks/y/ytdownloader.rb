@@ -1,9 +1,9 @@
 cask "ytdownloader" do
   arch arm: "arm64", intel: "x64"
 
-  version "4.2.0"
-  sha256 arm:   "71b604878e6c4f6973aa0bc3d9017d49a90c0ad1a2a089f3121c501faf4e2bc0",
-         intel: "c0f18a836ba70511f14381fe2f8e5c6dcbf93ffe8f39a953793c481fd75e090f"
+  version "4.3.0"
+  sha256 arm:   "7fe6ff624a87785a32d54325a985d362d48dff85642812bb14f4af2ed287e31b",
+         intel: "b28bf603631e7bc75ddfdfc3ed433756790ec545b4e6e659005db477c8b2f440"
 
   url "https://github.com/aandrew-me/ytDownloader/releases/download/v#{version}/YTDownloader_Mac_#{arch}.dmg"
   name "YTDownloader"
