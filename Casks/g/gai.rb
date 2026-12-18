@@ -1,6 +1,6 @@
 cask "gai" do
-  version "1.2.8"
-  sha256 "a79d7da3f5f7c64fe7a6f4ac679de087daba69978e8341d3a241a7bfd39200f5"
+  version "1.3.0"
+  sha256 "260947548af0e63d7feb587be8363a2a585c550430aa826d5413dc50c4ee936b"
 
   url "https://webpath.iche2.com/release/Gai-#{version}-universal.dmg"
   name "Gai"
