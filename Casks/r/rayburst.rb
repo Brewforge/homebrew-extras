@@ -1,6 +1,6 @@
 cask "rayburst" do
-  version "4.1.3"
-  sha256 "4f82b8479475d955db0a1f145d6194e801f3edf8d45afb3a68f49fc4c09f8c1b"
+  version "4.1.4"
+  sha256 "0044cc1622040924a94d9ea408d600b303a057bbac7a4a9804e5c37e006d2023"
 
   url "https://github.com/AnInsomniacy/rayburst/releases/download/v#{version}/Rayburst_#{version}_aarch64.dmg"
   name "Motrix Next"
