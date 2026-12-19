@@ -1,6 +1,6 @@
 cask "mogan" do
-  version "2026.3.12"
-  sha256 "6c29728170d5243d5c5178d6b3b5d5c20de08ae494ef66c7e4757230b0c97e53"
+  version "2026.3.13"
+  sha256 "a1f100f2e8ed2dbfb281b6604bea096f524a038748402d72f3936c586a3e17e8"
 
   url "https://github.com/MoganLab/mogan/releases/download/v#{version}/mogan-release-#{version}-osx-arm64-stable.zip"
   name "Mogan STEM"
