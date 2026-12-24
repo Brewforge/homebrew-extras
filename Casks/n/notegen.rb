@@ -1,9 +1,9 @@
 cask "notegen" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.41.0"
-  sha256 arm:   "89371da2387c69332c336413b80980662174708e4f7526856b257f3592591be6",
-         intel: "50c051086164e5c0be89f53d942b276202ac75658775c881bf187a06027d0908"
+  version "0.42.0"
+  sha256 arm:   "074e943087765b531ace40fdf676046f9859b93d2939630b478d48327f5bc391",
+         intel: "bd96a28f55061dba5f037773d908fec6271aacf116a7b17ba10193270ba18b45"
 
   url "https://github.com/codexu/note-gen/releases/download/note-gen-v#{version}/NoteGen_#{version}_#{arch}.dmg"
   name "NoteGen"
