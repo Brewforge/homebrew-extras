@@ -1,6 +1,6 @@
 cask "butterfly" do
-  version "2.6.4"
-  sha256 "70dafa848e2eb3edb754e1164bf2e78c753bcf1d60a881da3bdda8dc4b8828ad"
+  version "2.6.5"
+  sha256 "b91e1d6aaeea9714d238ee8d7152b1702c462d99be51139d5e56ad4ec3e1b0be"
 
   url "https://github.com/LinwoodDev/Butterfly/releases/download/v#{version}/linwood-butterfly-macos.dmg"
   name "Butterfly"
