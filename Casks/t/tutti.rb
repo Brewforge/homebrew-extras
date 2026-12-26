@@ -1,6 +1,6 @@
 cask "tutti" do
-  version "2.3.2"
-  sha256 "8421e9e773bf47bc0c1cfe4dcf0b3bac023b3b57bdb6dadb66d64d3a9412cecc"
+  version "2.4.0"
+  sha256 "fe9f6857c6497281fb4bd8e7f3a27050c803bc6fdd71c8f2eb9b4031a0ba98ad"
 
   url "https://github.com/BarryBarrywu/tutti/releases/download/v#{version}/Tutti-#{version}.zip"
   name "Tutti"
