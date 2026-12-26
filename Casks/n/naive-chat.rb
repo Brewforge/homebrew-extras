@@ -1,9 +1,9 @@
 cask "naive-chat" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.21.7"
-  sha256 arm:   "9819fbed7ccc249adeb3bed9c3c0a1c6e571c8c98e99b3b379d6a9432ba29170",
-         intel: "c694a4dc8964424064734ab018042a55ba64752d83f8f2a7ed1947b19f26a6bd"
+  version "0.21.8"
+  sha256 arm:   "ffed9c8acf53dd6815e393605f8614b5729cf1406ae96be544a8691d937d8684",
+         intel: "5ae6ab476f97b6107cb86307ea2a2b58b5db9e34c6dcb1c959c42cbbf9052cf5"
 
   url "https://naivechat.com/mac/#{arch}/naive-chat-#{version}-#{arch}.dmg"
   name "NaiveChat"
