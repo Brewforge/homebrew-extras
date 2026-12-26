@@ -1,9 +1,9 @@
 cask "ecopaste" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.3.0"
-  sha256 arm:   "47b590e1dc818a8b59ff81d0c2ec7b3fbce5c124b9090b2669402495f9a480f0",
-         intel: "1b1479009bab249c351f849c347ae27dff0daa5bc9d2feb5407aa964a10549af"
+  version "2.4.0"
+  sha256 arm:   "7839439b272914f89e1baa076c9e079266b377a7caabba71d552950e93a82b30",
+         intel: "0b5698eb7f127d16043b8e1681f2facc8e6b9a0697309c46dd7e8dbaa650f5f6"
 
   # 2.0.0 是 Go/NSGo/AppKit 重写，资产名也从 `EcoPaste_<ver>_<arch>.dmg` 改成
   # `ecopaste-<ver>-macos-<arch>.dmg`（arch 从 aarch64 改成 arm64），仓库同时
