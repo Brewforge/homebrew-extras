@@ -73,6 +73,7 @@ brew help
 |      `dorion`      |             [dorion](https://github.com/SpikeHD/Dorion)              | ![a](assets/a.svg)![1](assets/1.svg) |
 |  `goldendict-ng`   |     [GoldenDict-ng](https://xiaoyifang.github.io/goldendict-ng/)     | ![a](assets/a.svg)![1](assets/1.svg) |
 |    `gopeed-app`    |                     [Gopeed](https://gopeed.com)                     | ![a](assets/a.svg)![1](assets/1.svg) |
+|      `gpower`      | [G*Power](https://www.psychologie.hhu.de/arbeitsgruppen/allgemeine-psychologie-und-arbeitspsychologie/gpower) | ![b](assets/b.svg)![1](assets/1.svg) |
 |    `gridplayer`    |         [GridPlayer](https://github.com/vzhd1701/gridplayer)         | ![a](assets/a.svg)![1](assets/1.svg) |
 |     `hiddify`      |                 [Hiddify-Next](https://hiddify.com/)                 | ![a](assets/a.svg)![1](assets/1.svg) |
 |      `imfile`      |                     [imFile](https://imfile.io/)                     | ![a](assets/a.svg)![1](assets/1.svg) |
