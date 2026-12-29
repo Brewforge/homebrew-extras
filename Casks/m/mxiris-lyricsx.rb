@@ -1,6 +1,6 @@
 cask "mxiris-lyricsx" do
-  version "1.12.0,11200999"
-  sha256 "91c003752042501f5281fd7087c4d68f405c13c35d782a20fd127a8eee75c1de"
+  version "1.13.2,11302999"
+  sha256 "42dcaf5e0b388f7870032cae1089a4e76a633bda29c4918c0a12b4e31e625b2c"
 
   url "https://github.com/MxIris-LyricsX-Project/LyricsX/releases/download/v#{version.csv.first}/LyricsX_#{version.csv.first}+#{version.csv.second}.zip"
   name "LyricsX"
