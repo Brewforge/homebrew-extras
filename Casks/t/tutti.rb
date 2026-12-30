@@ -16,4 +16,6 @@ cask "tutti" do
   depends_on macos: :ventura
 
   app "Tutti.app"
+
+  uninstall quit: "com.recents.tutti"
 end
